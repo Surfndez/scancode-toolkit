@@ -28,7 +28,7 @@
     "mkdirp": "~0.5.1",
     "nodeunit": ">0.0.0",
     "nyc": "^2.1.0",
-    "uglify-js": "1.2.x",
+    "uglify-js": "3.19.x",
     "yargs": "~3.9.1"
   },
   "jam": {
