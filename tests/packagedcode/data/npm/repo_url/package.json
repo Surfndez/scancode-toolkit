@@ -54,7 +54,7 @@
         "redux": "^3.0.5",
         "rimraf": "^2.3.4",
         "webpack": "^1.12.15",
-        "webpack-dev-server": "^1.14.1"
+        "webpack-dev-server": "^5.2.5"
       },
       "_id": "react-mobile-navigation-modal@0.1.0-rc.3",
       "_shasum": "0ae0b2065295b14c9db60852215b3f60d5510a99",
